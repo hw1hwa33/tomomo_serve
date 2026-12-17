@@ -1,0 +1,11 @@
+[project]
+name = "totomo"
+version = "0.1.0"
+description = "NumPy로 직접 구현하는 Decoder-only 트랜스포머 (학습용)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "jupyter",
+    "requests",
+    "beautifulsoup4",
+]
